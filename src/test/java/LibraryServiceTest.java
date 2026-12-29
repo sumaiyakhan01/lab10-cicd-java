@@ -6,7 +6,7 @@ class LibraryServiceTest {
     @Test
     void addBookIncreasesCopies() {
         LibraryService service = new LibraryService();
-        assertEquals(99, service.addBook("Clean Code", 3));
+        assertEquals(3, service.addBook("Clean Code", 3));
     }
 
     @Test
